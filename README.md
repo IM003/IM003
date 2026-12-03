@@ -68,10 +68,23 @@ I'm also a **co-founder of PULSAR Consulting** and a freelance FlutterFlow devel
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/IM003/multimodal-product-intelligence">
+        <img src="assets/projects/multimodal-product-intelligence.png" width="100%" alt="Pixel art illustration of the Multimodal Product Intelligence system"/>
+      </a>
+      <p><sub><strong>PROJECT / 01</strong></sub></p>
+      <h3>Multimodal Product Intelligence</h3>
+      <p><sub>CBIR · RECOMMENDATION · CTR PREDICTION</sub></p>
+      <p>An end-to-end system for multimodal catalogue understanding, similarity search, content-based recommendation and CTR prediction with leakage-safe evaluation.</p>
+      <p><kbd>PYTHON</kbd> <kbd>CLIP</kbd> <kbd>SCIKIT-LEARN</kbd></p>
+      <a href="https://github.com/IM003/multimodal-product-intelligence">
+        <img src="https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Multimodal Product Intelligence repository"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/IM003/mmctr-prediction-challenge">
         <img src="assets/projects/mmctr.png" width="100%" alt="Pixel art illustration of the MM-CTR multimodal prediction pipeline"/>
       </a>
-      <p><sub><strong>PROJECT / 01</strong></sub></p>
+      <p><sub><strong>PROJECT / 02</strong></sub></p>
       <h3>MM-CTR Prediction Challenge</h3>
       <p><sub>MULTIMODAL AI · CLICK-THROUGH RATE</sub></p>
       <p>A reproducible comparison of a DIN baseline and an explicit-interaction variant for multimodal CTR prediction on MicroLens x2.</p>
@@ -80,11 +93,13 @@ I'm also a **co-founder of PULSAR Consulting** and a freelance FlutterFlow devel
         <img src="https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View MM-CTR repository"/>
       </a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/IM003/etics">
         <img src="assets/projects/etics.png" width="100%" alt="Pixel art illustration of the ETICS legal AI analysis pipeline"/>
       </a>
-      <p><sub><strong>PROJECT / 02</strong></sub></p>
+      <p><sub><strong>PROJECT / 03</strong></sub></p>
       <h3>ETICS</h3>
       <p><sub>LEGAL RAG · CONTRACT ANALYSIS</sub></p>
       <p>A local pipeline for analysing banking contracts through legal retrieval, LLM-based clause assessment and human evaluation.</p>
@@ -93,32 +108,17 @@ I'm also a **co-founder of PULSAR Consulting** and a freelance FlutterFlow devel
         <img src="https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View ETICS repository"/>
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/IM003/pfe-search-engine">
         <img src="assets/projects/pfe-search-engine.png" width="100%" alt="Pixel art illustration of the PFE Search Engine workflow"/>
       </a>
-      <p><sub><strong>PROJECT / 03</strong></sub></p>
+      <p><sub><strong>PROJECT / 04</strong></sub></p>
       <h3>PFE Search Engine</h3>
       <p><sub>AI EXTRACTION · WORKFLOW AUTOMATION</sub></p>
       <p>A local n8n pipeline that detects, structures and deduplicates internship offers while preserving human control.</p>
       <p><kbd>JAVASCRIPT</kbd> <kbd>N8N</kbd> <kbd>LLM</kbd></p>
       <a href="https://github.com/IM003/pfe-search-engine">
         <img src="https://img.shields.io/badge/View_repository-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View PFE Search Engine repository"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/IM003?tab=repositories">
-        <img src="assets/projects/more-projects.png" width="100%" alt="Pixel art illustration representing Ibrahim's other projects"/>
-      </a>
-      <p><sub><strong>PROJECTS / LAB</strong></sub></p>
-      <h3>More Projects</h3>
-      <p><sub>DATA · AI · AUTOMATION · SOFTWARE</sub></p>
-      <p>Explore my public repositories, technical experiments, research work and software projects.</p>
-      <p><kbd>EXPLORE</kbd> <kbd>LEARN</kbd> <kbd>BUILD</kbd></p>
-      <a href="https://github.com/IM003?tab=repositories">
-        <img src="https://img.shields.io/badge/Browse_projects-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Browse all repositories"/>
       </a>
     </td>
   </tr>
